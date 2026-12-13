@@ -19,9 +19,9 @@ if (!function_exists('clStaffHead')) {
     {
         // [label, accent, darker shade, soft tint, logo for login screens, header logo, entry page, one-line description]
         return [
-            'inventory' => ['Inventory', '#2563eb', '#1d4ed8', '#eaf1fe', 'cakelab-inventory/clInventoryMid.svg', 'cakelab-inventory/clInventory.svg', '/cl-test/invtest/dashboard.php', 'Ingredients, production and dispatch'],
-            'pos' => ['Point of Sale', '#0f766e', '#115e59', '#e6f4f2', 'cakelab-retail/clRetailMid.svg', 'cakelab-retail/clRetail.svg', '/cl-test/postest/plogin.php', 'Counter, shift and branch records'],
-            'sales' => ['Sales', '#7c3aed', '#6d28d9', '#f1eafe', 'cakelab-sales/clSalesMid.svg', 'cakelab-sales/clSales.svg', '/cl-test/salestest/dashboard.php', 'Revenue, reports and transactions'],
+            'inventory' => ['Inventory', '#2563eb', '#1d4ed8', '#eaf1fe', 'cakelab-inventory/clInventoryMid.svg', 'cakelab-inventory/clInventory.svg', '/cl-test/invtest/dashboard/dashboard.php', 'Ingredients, production and dispatch'],
+            'pos' => ['Point of Sale', '#0f766e', '#115e59', '#e6f4f2', 'cakelab-retail/clRetailMid.svg', 'cakelab-retail/clRetail.svg', '/cl-test/postest/login/plogin.php', 'Counter, shift and branch records'],
+            'sales' => ['Sales', '#7c3aed', '#6d28d9', '#f1eafe', 'cakelab-sales/clSalesMid.svg', 'cakelab-sales/clSales.svg', '/cl-test/salestest/dashboard/dashboard.php', 'Revenue, reports and transactions'],
             'kiosk' => ['Kiosk', '#d92323', '#b51c1c', '#fdecea', 'cakelab-kiosk/clKioskMid.svg', 'cakelab-kiosk/clKiosk.svg', '/cl-test/kiosktest/custom/login.php', 'Kiosk orders, counter and cake stock'],
         ];
     }
@@ -221,9 +221,9 @@ if (!function_exists('clStaffHead')) {
     function clLoginSwitch(string $current): string
     {
         $pages = [
-            'inventory' => ['Inventory', '/cl-test/invtest/invlogin.php'],
-            'pos' => ['Point of Sale', '/cl-test/postest/plogin.php'],
-            'sales' => ['Sales', '/cl-test/salestest/slogin.php'],
+            'inventory' => ['Inventory', '/cl-test/invtest/login/invlogin.php'],
+            'pos' => ['Point of Sale', '/cl-test/postest/login/plogin.php'],
+            'sales' => ['Sales', '/cl-test/salestest/login/slogin.php'],
             'kiosk' => ['Kiosk', '/cl-test/kiosktest/custom/login.php'],
         ];
         $colors = array_map(static fn(array $system): string => $system[1], clStaffSystems());

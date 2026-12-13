@@ -1,0 +1,21 @@
+# Pages of this system live in folders (moved 2026-12-13). Old links and bookmarks to the
+# former addresses are forwarded here; 307 keeps a form post a post and keeps the query string.
+RedirectMatch 307 ^/cl-test/invtest/accmgmt\.php$ /cl-test/invtest/accounts/accmgmt.php
+RedirectMatch 307 ^/cl-test/invtest/category\.php$ /cl-test/invtest/ingredients/category.php
+RedirectMatch 307 ^/cl-test/invtest/dashboard\.php$ /cl-test/invtest/dashboard/dashboard.php
+RedirectMatch 307 ^/cl-test/invtest/dispatchlog\.php$ /cl-test/invtest/records/dispatchlog.php
+RedirectMatch 307 ^/cl-test/invtest/finishg\.php$ /cl-test/invtest/finished/finishg.php
+RedirectMatch 307 ^/cl-test/invtest/history\.php$ /cl-test/invtest/records/history.php
+RedirectMatch 307 ^/cl-test/invtest/invlogin\.php$ /cl-test/invtest/login/invlogin.php
+RedirectMatch 307 ^/cl-test/invtest/item\.php$ /cl-test/invtest/ingredients/item.php
+RedirectMatch 307 ^/cl-test/invtest/logout\.php$ /cl-test/invtest/login/logout.php
+RedirectMatch 307 ^/cl-test/invtest/master\.php$ /cl-test/invtest/ingredients/master.php
+RedirectMatch 307 ^/cl-test/invtest/myacc\.php$ /cl-test/invtest/accounts/myacc.php
+RedirectMatch 307 ^/cl-test/invtest/prodform\.php$ /cl-test/invtest/production/prodform.php
+RedirectMatch 307 ^/cl-test/invtest/prodlog\.php$ /cl-test/invtest/production/prodlog.php
+RedirectMatch 307 ^/cl-test/invtest/prodqueue\.php$ /cl-test/invtest/production/prodqueue.php
+RedirectMatch 307 ^/cl-test/invtest/rcategory\.php$ /cl-test/invtest/recipes/rcategory.php
+RedirectMatch 307 ^/cl-test/invtest/ritem\.php$ /cl-test/invtest/recipes/ritem.php
+RedirectMatch 307 ^/cl-test/invtest/rmaster\.php$ /cl-test/invtest/recipes/rmaster.php
+RedirectMatch 307 ^/cl-test/invtest/temporary\.php$ /cl-test/invtest/accounts/temporary.php
+RedirectMatch 307 ^/cl-test/invtest/waste\.php$ /cl-test/invtest/records/waste.php
