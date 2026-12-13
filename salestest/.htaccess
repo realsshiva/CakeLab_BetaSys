@@ -1,0 +1,12 @@
+# Pages of this system live in folders (moved 2026-12-13). Old links and bookmarks to the
+# former addresses are forwarded here; 307 keeps a form post a post and keeps the query string.
+RedirectMatch 307 ^/cl-test/salestest/accmgmt\.php$ /cl-test/salestest/accounts/accmgmt.php
+RedirectMatch 307 ^/cl-test/salestest/dashboard\.php$ /cl-test/salestest/dashboard/dashboard.php
+RedirectMatch 307 ^/cl-test/salestest/pxreport\.php$ /cl-test/salestest/reports/pxreport.php
+RedirectMatch 307 ^/cl-test/salestest/pzreport\.php$ /cl-test/salestest/reports/pzreport.php
+RedirectMatch 307 ^/cl-test/salestest/slogin\.php$ /cl-test/salestest/login/slogin.php
+RedirectMatch 307 ^/cl-test/salestest/sreceipt\.php$ /cl-test/salestest/reports/sreceipt.php
+RedirectMatch 307 ^/cl-test/salestest/sreport\.php$ /cl-test/salestest/reports/sreport.php
+RedirectMatch 307 ^/cl-test/salestest/thistory\.php$ /cl-test/salestest/history/thistory.php
+RedirectMatch 307 ^/cl-test/salestest/tkiosk\.php$ /cl-test/salestest/history/tkiosk.php
+RedirectMatch 307 ^/cl-test/salestest/tretail\.php$ /cl-test/salestest/history/tretail.php

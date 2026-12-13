@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/../invtest/db.php';
+require_once __DIR__ . '/../invtest/includes/db.php';
 require_once __DIR__ . '/custom/coptions.php';
 
 if (session_status() !== PHP_SESSION_ACTIVE) {

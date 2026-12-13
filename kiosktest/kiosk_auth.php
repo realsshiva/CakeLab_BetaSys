@@ -11,7 +11,7 @@ if (session_status() !== PHP_SESSION_ACTIVE) {
 	session_start();
 }
 
-require_once __DIR__ . '/../invtest/db.php';
+require_once __DIR__ . '/../invtest/includes/db.php';
 require_once __DIR__ . '/custom/coptions.php';   // how a custom cake's saved design is read
 
 const KIOSK_ROLE_OWNER = 'owner';

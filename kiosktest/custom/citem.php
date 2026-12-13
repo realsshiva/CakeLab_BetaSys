@@ -248,7 +248,7 @@ $pageTitle = $family !== null ? (string)$family['ccf-Name'] : 'Custom Cake Setup
 	<title><?= kioskEscape($pageTitle) ?> · CakeLab Kiosk</title>
 	<?php kioskStaffHead(); ?>
 	<style>
-		/* The grid of base cakes: the same cards as the Inventory recipe pages (invtest/ritem.php). */
+		/* The grid of base cakes: the same cards as the Inventory recipe pages (invtest/recipes/ritem.php). */
 		.setup-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
 		.cl-card.setup-card { display: flex; flex-direction: row; align-items: center; gap: 14px; min-width: 0; min-height: 76px; padding: 14px 16px; }
 		.setup-icon { display: grid; flex: 0 0 44px; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--cl-accent-soft); color: var(--cl-accent); }

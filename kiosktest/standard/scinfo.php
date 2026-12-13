@@ -2,7 +2,7 @@
 if (session_status() !== PHP_SESSION_ACTIVE) {
     session_start();
 }
-require_once __DIR__ . '/../../invtest/db.php';
+require_once __DIR__ . '/../../invtest/includes/db.php';
 require_once __DIR__ . '/../../assets/photo.php';
 
 function esc(string $value): string
